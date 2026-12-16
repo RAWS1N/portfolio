@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Dharmi Chand — Resume</title>
+<style>
+  @page { size: A4; margin: 14mm 15mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 9.6pt;
+    line-height: 1.38;
+    color: #1a1a1a;
+  }
+  a { color: inherit; text-decoration: none; }
+  h1 { font-size: 21pt; font-weight: 700; letter-spacing: -0.01em; }
+  .title { font-size: 11pt; color: #0b6fa4; font-weight: 700; margin-top: 1px; }
+  .contact {
+    margin-top: 5px; padding-bottom: 7px; border-bottom: 2px solid #9a9a9a;
+    font-size: 9pt; color: #333;
+  }
+  .contact span + span::before { content: " | "; color: #999; }
+  h2 {
+    font-size: 11.5pt; font-weight: 700; margin: 11px 0 6px;
+    padding-bottom: 3px; border-bottom: 1.5px solid #9a9a9a;
+  }
+  p.summary { text-align: justify; }
+  .job { margin-bottom: 8px; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .company { font-weight: 700; text-transform: uppercase; font-size: 9.6pt; }
+  .role { font-weight: 700; }
+  .meta { color: #444; font-size: 9pt; white-space: nowrap; }
+  ul { margin: 3px 0 0 15px; }
+  li { margin-bottom: 1.5px; }
+  .stack { font-size: 8.8pt; color: #444; margin-top: 2px; }
+  .stack b { color: #1a1a1a; }
+  .skills div { display: grid; grid-template-columns: 112px 1fr; margin-bottom: 3px; }
+</style>
+</head>
+<body>
+  <h1>Dharmi Chand</h1>
+  <div class="title">Full Stack &amp; DevOps Engineer</div>
+  <div class="contact">
+    <span><a href="mailto:dharmicsinga@gmail.com">dharmicsinga@gmail.com</a></span>
+    <span><a href="https://www.linkedin.com/in/dharmi-chand-a90b25257/">linkedin.com/in/dharmi-chand-a90b25257</a></span>
+    <span><a href="https://github.com/RAWS1N">github.com/RAWS1N</a></span>
+    <span><a href="https://www.flatmint.in">flatmint.in</a></span>
+    <span>Beawar, Rajasthan</span>
+  </div>
+
+  <h2>Summary</h2>
+  <p class="summary">
+    Full Stack &amp; DevOps Engineer with 3+ years of experience building, deploying and running scalable web and
+    mobile applications. Led a team of 10 engineers across multiple concurrent projects and migrated production
+    workloads from AWS VMs to Azure Container Apps (backends) and Vercel (frontends) behind Cloudflare. Strong in
+    system design, complex SQL query building and optimization, multi-layer role-based access control, server and
+    cloud security, code review, and shipping stable production releases. Works across JavaScript, TypeScript,
+    Node.js, Next.js, React, React Native, Angular, NestJS, GraphQL, PostgreSQL, MySQL, MongoDB and Redis, and uses
+    Claude and Cursor for AI-assisted development.
+  </p>
+
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="company">My Two Bigha Pvt. Ltd.</span>
+      <span class="meta">Gurugram, Haryana</span>
+    </div>
+    <div class="job-head">
+      <span class="role">Full Stack Developer · Team Lead</span>
+      <span class="meta">08/2025 – 10/2026</span>
+    </div>
+    <ul>
+      <li>Led a team of 10 engineers across multiple concurrent projects, owning architecture, code reviews and production releases.</li>
+      <li>Mentored the team on technical architecture: how each feature should be built end to end, how tables should be structured, and how to design database schemas for them.</li>
+      <li>Migrated the website, dashboard and other projects off AWS VMs: backends to Docker containers on Azure Container Apps, frontends to Vercel, all fronted by Cloudflare.</li>
+      <li>Designed scalable system architecture for web and mobile apps using Next.js, Node.js, GraphQL, PostgreSQL, Redis and Expo (React Native).</li>
+      <li>Managed cloud infrastructure across Azure and AWS, keeping production environments secure and stable.</li>
+      <li>Integrated Razorpay payments; Interakt, MSG91 and Twilio messaging; Kommuno telephony; and Mapbox maps.</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> Next.js, TypeScript, Node.js, GraphQL, PostgreSQL, Redis, Docker, Azure Container Apps, Vercel, Cloudflare, AWS, Expo</div>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="company">Plusone Technologies</span>
+      <span class="meta">Gurugram, Haryana</span>
+    </div>
+    <div class="job-head">
+      <span class="role">Full Stack Engineer</span>
+      <span class="meta">11/2024 – 06/2025</span>
+    </div>
+    <ul>
+      <li>Built a food-delivery platform for a restaurant-chain client: customer and driver mobile apps (Ionic), a customer website, an admin dashboard, and a staff-management dashboard for assigning, scheduling and tracking tasks.</li>
+      <li>Developed front-ends in Angular and back-end services in NestJS and Node.js with TypeScript on Ubuntu.</li>
+      <li>Used AWS EC2 and S3 for scalable infrastructure and storage.</li>
+      <li>Wrote and optimized complex MySQL queries for fast, efficient data retrieval.</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> Angular, Ionic, NestJS, Node.js, TypeScript, MySQL, AWS EC2, AWS S3, Ubuntu</div>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="company">Ascend Capital</span>
+      <span class="meta">Rajasthan</span>
+    </div>
+    <div class="job-head">
+      <span class="role">Full Stack Developer</span>
+      <span class="meta">03/2024 – 11/2024</span>
+    </div>
+    <ul>
+      <li>Built a loan management system end to end on the PERN stack, from customer onboarding to signed loan agreement.</li>
+      <li>Designed complex multi-layer role-based access control (RBAC) for internal teams.</li>
+      <li>Integrated Signzy for digital loan agreements, with signed documents stored in AWS S3 and records saved across multiple related tables.</li>
+      <li>Built digital KYC with Aadhaar and PAN verification, plus automated CIBIL credit-score checks.</li>
+      <li>Built a React Native mobile app alongside the React web front-end.</li>
+      <li>Built a tele-dashboard for the calling team, integrated with Exotel's telephony API, and ran WhatsApp campaigns through Interakt.</li>
+      <li>Wrote and optimized complex PostgreSQL queries for data-heavy loan workflows.</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> PostgreSQL, Express.js, React, React Native, Node.js, AWS S3, Signzy, Exotel, Interakt</div>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="company">EBO Solutions Pvt. Ltd.</span>
+      <span class="meta">Maharashtra · Remote</span>
+    </div>
+    <div class="job-head">
+      <span class="role">Full Stack Developer · Intern</span>
+      <span class="meta">03/2023 – 08/2023</span>
+    </div>
+    <ul>
+      <li>Key contributor to an e-commerce platform serving 1,000+ daily active users.</li>
+      <li>Developed APIs on MongoDB, Node.js and Express.js, and responsive React front-ends; managed complex state with the Context API.</li>
+    </ul>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="job">
+    <div class="job-head">
+      <span class="role">Flatmint · <a href="https://www.flatmint.in">flatmint.in</a></span>
+      <span class="meta">Solo project</span>
+    </div>
+    <ul>
+      <li>Rental platform for rooms in shared flats, PG beds and whole flats, where every listing shows the people already living there.</li>
+      <li>Built solo end to end (system design, frontend, backend and database) and deployed it to the cloud.</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> Next.js, Express.js, Node.js, PostgreSQL, Drizzle ORM</div>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><b>Frontend</b><span>Next.js, React, React Native (Expo), Angular, Ionic, TypeScript, JavaScript, HTML, CSS</span></div>
+    <div><b>Backend</b><span>Node.js, Express.js, NestJS, GraphQL, REST APIs, Python</span></div>
+    <div><b>Data</b><span>PostgreSQL, MySQL, MongoDB, Redis, Supabase, Drizzle ORM, Sequelize, Mongoose</span></div>
+    <div><b>DevOps &amp; Cloud</b><span>Azure Container Apps, Azure, AWS (EC2, S3), Docker, Vercel, Cloudflare, Ubuntu / Linux, Git, GitHub</span></div>
+    <div><b>Integrations</b><span>Razorpay, Signzy, Interakt, MSG91, Twilio, Exotel, Kommuno, Mapbox, Notion</span></div>
+    <div><b>Practices</b><span>System design, database schema design, architecture mentoring, query optimization, multi-layer RBAC, server &amp; cloud security, code review, team leadership, AI-assisted development (Claude, Cursor)</span></div>
+  </div>
+</body>
+</html>
