@@ -21,6 +21,19 @@ export default function Navbar() {
   const [active, setActive] = useState("");
   const [open, setOpen] = useState(false);
 
+  // Close the menu, then scroll to the section below the fixed navbar.
+  const goTo = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
+    e.preventDefault();
+    setOpen(false);
+    const el = document.getElementById(id);
+    if (!el) return;
+    requestAnimationFrame(() => {
+      const top = id === "top" ? 0 : el.getBoundingClientRect().top + window.scrollY - 70;
+      window.scrollTo({ top, behavior: "smooth" });
+      history.replaceState(null, "", `#${id}`);
+    });
+  };
+
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
     onScroll();
@@ -52,13 +65,17 @@ export default function Navbar() {
         transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
       >
         <div className="container nav-inner">
-          <a href="#top" className="logo">
+          <a href="#top" className="logo" onClick={(e) => goTo(e, "top")}>
             &lt;dharmi<span>.dev</span>/&gt;
           </a>
           <ul className="nav-links">
             {links.map((l) => (
               <li key={l.id} style={{ position: "relative" }}>
-                <a href={`#${l.id}`} className={active === l.id ? "active" : ""}>
+                <a
+                  href={`#${l.id}`}
+                  className={active === l.id ? "active" : ""}
+                  onClick={(e) => goTo(e, l.id)}
+                >
                   {active === l.id && (
                     <motion.span layoutId="nav-pill" className="nav-pill"
                       transition={{ type: "spring", stiffness: 380, damping: 32 }} />
@@ -76,12 +93,15 @@ export default function Navbar() {
           {open && (
             <motion.nav
               className="mobile-menu"
-              initial={{ height: 0, opacity: 0 }}
-              animate={{ height: "auto", opacity: 1 }}
-              exit={{ height: 0, opacity: 0 }}
+              // Don't animate height: "auto" here. Framer Motion measures it by saving
+              // and restoring scrollY, which cancels the scroll to the tapped section.
+              initial={{ opacity: 0, y: -12 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -12 }}
+              transition={{ duration: 0.2 }}
             >
               {links.map((l) => (
-                <a key={l.id} href={`#${l.id}`} onClick={() => setOpen(false)}>
+                <a key={l.id} href={`#${l.id}`} onClick={(e) => goTo(e, l.id)}>
                   {l.label}
                 </a>
               ))}
